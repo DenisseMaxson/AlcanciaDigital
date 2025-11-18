@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Alcancía Digital</title>
+    <link rel="stylesheet" href="CSS/styles.css"> 
+</head>
+<body>
+    <div class="contenedor">
+        <h1>• ────── Alcancía Digital ૮꒰ ˶• ༝ •˶꒱ა ♡ ────── •</h1>
+
+        <div id="saldo-total">
+            <h2>Saldo Total: $<span id="saldo">0.00</span></h2>
+        </div>
+
+        <hr>
+
+        <h2>Ahorrar Dinero (Meter)</h2>
+        <div class="ahorro-botones">
+            <button onclick="registrarMovimiento(1, 'ahorro')">$1</button>
+            <button onclick="registrarMovimiento(2, 'ahorro')">$2</button>
+            <button onclick="registrarMovimiento(5, 'ahorro')">$5</button>
+            <button onclick="registrarMovimiento(10, 'ahorro')">$10</button>
+            <button onclick="registrarMovimiento(20, 'ahorro')">$20</button>
+            <button onclick="registrarMovimiento(50, 'ahorro')">$50</button>
+            <button onclick="registrarMovimiento(100, 'ahorro')">$100</button>
+            <button onclick="registrarMovimiento(200, 'ahorro')">$200</button>
+            <button onclick="registrarMovimiento(500, 'ahorro')">$500</button>
+        </div>
+
+        <hr>
+
+        <h2>Retirar Dinero (Sacar)</h2>
+        <div class="seccion-retiro">
+            <input type="number" id="cantidadRetiro" placeholder="Cantidad a retirar" min="1">
+            <button onclick="retirarDinero()">Retirar</button>
+        </div>
+
+        <hr>
+
+        <h2>Historial de Movimientos</h2>
+        <ul id="historial">
+            </ul>
+    </div>
+
+    <script src="JS/miScript.js"></script>
+</body>
+</html>
